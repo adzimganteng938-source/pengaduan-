@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pengaduan tickets</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="navbar-inner">
+     
+      <nav class="nav" aria-label="Menu utama">
+         <a href="cardpengaduan.html" aria-current="page">Ajukan tiket</a>
+        <a href="riwayat.html">Riwayat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container narrow">
+    <div class="page-head">
+      <div>
+        <h1>FORM PENGADUAN DAN PERMINTAAN LAYANAN LPTIK</h1>
+        <p class="sub">Data di bawah ini. Wajib diisi.</p>
+      </div>
+    </div>
+
+    <form class="card form" id="form-tiket">
+
+      <div class="form-row">
+        <label>
+          <span>Nama </span>
+          <input class="field" type="text" name="nama" required autocomplete="name" placeholder="Nama lengkap pelapor">
+        </label>
+
+        <label>
+          <span>Lembaga / Program studi </span>
+          <input class="field" type="text" name="unit" list="daftar-unit" required placeholder="Pilih atau ketik">
+          <datalist id="daftar-unit">
+            <option value="LPTIK">
+            <option value="Fakultas Kesehatan">
+            <option value="Fakultas Ekonomi dan Bisnis">
+            <option value="Biro Administrasi Umum">
+            <option value="Perpustakaan">
+          </datalist>
+        </label>
+      </div>
+
+      <fieldset>
+        <legend>Tipe laporan </legend>
+        <div class="choice">
+          <input type="radio" id="tipe-incident" name="tipe" value="incident" checked>
+          <label for="tipe-incident">Incident (ada yang rusak/error)</label>
+
+          <input type="radio" id="tipe-request" name="tipe" value="request">
+          <label for="tipe-request">Request (butuh perbaikan)</label>
+        </div>
+      </fieldset>
+
+      <div class="form-row">
+        <label>
+          <span>Jenis incident <span class="req"></span></span>
+          <select class="field" name="jenis" required>
+            <option value="" selected disabled>Pilih jenis</option>
+            <option>Jaringan / Wi-Fi</option>
+            <option>Komputer / laptop</option>
+            <option>Printer / scanner</option>
+            <option>Proyektor / peralatan kelas</option>
+            <option>Aplikasi / sistem informasi</option>
+            <option>Akun &amp; kata sandi</option>
+            <option>Lainnya</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Nama ruang </span>
+          <input class="field" type="text" name="ruang" required placeholder="Contoh: Lab Komputer 2">
+        </label>
+      </div>
+
+      <label>
+        <span>Detail laporan </span>
+        <textarea class="field" name="detail" required placeholder="Jelaskan apa yang terjadi"></textarea>
+      </label>
+
+      <label>
+        <span>Bukti laporan</span>
+        <input class="field" type="file" name="bukti" multiple accept="image/*,.pdf">
+      </label>
+
+      <div class="row">
+        <a class="btn ghost" href="riwayat.html">Batal</a>
+        <button class="btn" type="submit">Kirim tiket</button>
+      </div>
+    </form>
+  </main>
+
+</body>
+</html>

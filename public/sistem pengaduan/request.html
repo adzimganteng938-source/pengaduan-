@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pengaduan tickets</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="request-page">
+
+   <header class="navbar">
+    <div class="navbar-inner">
+     
+      <nav class="nav" aria-label="Menu utama">
+         <a href="cardpengaduan.html" aria-current="page">Ajukan tiket</a>
+        <a href="riwayat.html">Riwayat</a>
+      </nav>
+    </div>
+
+  </header>
+
+  <main class="request-container">
+    <h1>Request a service</h1>
+
+    <form class="request-form" id="form-tiket">
+      <label>
+        <span>Urgency</span>
+        <select class="field" name="urgency" required>
+          <option value="low">Low</option>
+          <option value="medium">Medium</option>
+          <option value="high">High</option>
+          <option value="critical">Critical</option>
+        </select>
+      </label>
+
+      <label>
+        <span>Category</span>
+        <select class="field" name="category" required>
+          <option>Jaringan / Wi-Fi</option>
+          <option>Komputer / laptop</option>
+          <option>Printer / scanner</option>
+          <option>Aplikasi / sistem informasi</option>
+          <option>Akun & kata sandi</option>
+          <option>Lainnya</option>
+        </select>
+      </label>
+
+      <label>
+        <span>User devices</span>
+        <select class="field" name="device" required>
+          <option>Laptop</option>
+          <option>Desktop computer</option>
+          <option>Printer</option>
+        </select>
+      </label>
+
+      <label>
+        <span>Observers</span>
+        <input class="field" type="text" name="observers" placeholder="Observers">
+      </label>
+
+      <label>
+        <span>Location</span>
+        <select class="field" name="location" required>
+          <option>Lantai 1</option>
+          <option>Lantai 2</option>
+          <option>Lantai 3</option>
+          <option>Lantai 4</option>
+          <option>Lantai 5</option>
+        </select>
+      </label>
+
+      <label class="request-wide-field">
+        <span>Title</span>
+        <input class="field" type="text" name="title" required>
+      </label>
+
+      <label class="request-wide-field">
+        <textarea class="field request-description" name="description" required></textarea>
+      </label>
+
+      <label class="request-wide-field">
+        <span>Attachments</span>
+        <span class="attachment-box">
+          <strong>File(s) (10 MB max)</strong>
+          <small>Drag & drop your file here, or</small>
+          <input type="file" name="attachments" multiple accept="image/*,.pdf">
+        </span>
+      </label>
+
+      <div class="request-actions">
+        <button class="request-submit" type="submit">&#10003; <span>Submit</span></button>
+      </div>
+    </form>
+  </main>
+
+</body>
+</html>
